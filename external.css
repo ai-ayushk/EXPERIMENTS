@@ -1,0 +1,93 @@
+body {
+  background-color: rgb(247, 248, 251);
+}
+.productdetails {
+  margin: none;
+  padding: none;
+  height: box-height;
+  width: full-width;
+  text-align: center;
+}
+.productname {
+  margin: 0px;
+  padding: 0px;
+  height: box-height;
+  width: full-width;
+  text-align: left;
+  font-weight: bold;
+}
+.productdescription {
+  padding: none;
+  height: box-height;
+  width: full-width;
+  text-align: left;
+  font-size: 10px;
+}
+.inner {
+  margin: 2px;
+  padding: auto;
+  background-color: black;
+  height: box-height;
+  width: full-width;
+  text-align: center;
+}
+
+.container {
+  margin: 3px;
+  padding: 10px;
+  background-color: white;
+  border: 1px solid rgb(247, 248, 251);
+  height: box-height;
+  width: 290px;
+}
+.product {
+  margin: 0px;
+  padding: 0px;
+  background-color: white;
+  height: box-height;
+  width: full-width;
+}.discount {
+  font-size: 12px;
+  color: green;
+}
+.original-price {
+  text-align: left;
+  font-size: 12px;
+  color: rgb(111, 108, 108);
+  text-decoration: line-through;
+}.product_price {
+  text-align: left;
+}
+.purchase {
+  background-color: blue;
+  height: box-height;
+  width: full-width;
+  text-align: center;
+  color: white;
+}
+/* EXPERIMENT-7 */
+.navbar {
+  background-color: rgb(189, 190, 192);
+  height: box-height;
+  width: full-width;
+  text-align: center;
+  margin: 0px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.menu1 {
+  background-color: rgb(170, 222, 242);
+  padding-left: 4px;
+  padding-right: 4px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  margin: 2px;
+}
+.menu2 {
+  background-color: rgb(108, 246, 133);
+  padding-left: 4px;
+  padding-right: 4px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  margin: 2px;
+}
